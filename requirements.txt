@@ -1,0 +1,6 @@
+jupyterlab==4.6.6
+kafka-python==3.0.13
+pandas==3.1.1
+pyarrow==26.0.1
+pyspark==4.3.0
+streamlit==1.67.0

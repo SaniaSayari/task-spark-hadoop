@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Large datasets
+data/raw/*
+data/processed/*
+
+# Preserve directory structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Spark temporary files
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoint/
+checkpoints/
+_spark_metadata/
+
+# Hadoop and Kafka runtime data
+hadoop/logs/
+kafka/logs/
+kafka/data/
+
+# Temporary files
+*.log
+*.tmp
+*.pid
+
+# Secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Spark generated metadata
+*.crc
+_SUCCESS
